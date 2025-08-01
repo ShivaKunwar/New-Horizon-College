@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+#contact-us {
+  height: 150vh;
+  width: 100%;
+  background: #000;
+  position: relative;
+}
+
+#img {
+  height: 50vh;
+  width: 100%;
+  border-radius: 50px 0 50px 0;
+  background-image: url("https://importeduma.thimpress.com/wp-content/uploads/2015/12/bg-page.jpg");
+  position: relative;
+  opacity: 0.5;
+}
+
+#contact-in h3 {
+  font-family: cursive;
+  position: absolute;
+  top: 0;
+  color: white;
+  margin-top: 150px;
+  margin-left: 40%;
+  font-size: 70px;
+}
+
+#contact-info {
+  height: 500px;
+  width: 50%;
+  /*background: red;*/
+  align-items: center;
+  justify-content: center;
+  margin-left: 100px;
+}
+
+#contact-info h3 {
+  color: rgb(255, 94, 0);
+  font-size: 40px;
+  margin-top: 50px;
+  margin-left: 25px;
+  font-weight: bold;
+  justify-content: space-between 50px;
+}
+
+#contact-info p {
+  margin-right: 50px;
+  padding-right: 50px;
+  color: white;
+  font-size: 25px;
+  margin-top: 20px;
+  /*font-family: serif;*/
+
+}
+
+i {
+  color: rgb(255, 94, 0);
+  margin-right: 20px;
+}
+
+#send-message {
+  height: 100vh;
+  width: 50%;
+  /*background: purple;*/
+  position: absolute;
+  top: 50vh;
+  right: 0;
+  margin-right: 20px;
+
+}
+
+#send-message h3 {
+  color: rgb(255, 94, 0);
+  font-size: 40px;
+  margin-top: 50px;
+  margin-left: 25px;
+  font-weight: bold;
+  justify-content: space-between 50px;
+  text-transform: uppercase;
+}
+
+#send-message p {
+  margin-right: 50px;
+  color: white;
+  font-size: 25px;
+  margin-top: 20px;
+  padding-left: 20px;
+  font-family: serif;
+}
+
+#form {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  width: 50%;
+  margin-left: 100px;
+  margin-top: 100px;
+  color: #000;
+}
+
+#form form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 8px;
+}
+
+input,
+textarea {
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: #000;
+}
+
+button {
+  padding: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#footer {
+  background-color: #C3BBB1;
+  border-radius: 50px 0 50px 0;
+  background-color: rgb(23, 23, 220);
+  color: black;
+  padding-top: 50px;
+  height: 50vh;
+  width: 100%;
+}
+
+.container {
+  width: 1140px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-content {
+  width: 33.3%;
+}
+
+.footer-content h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.footer-content p {
+  width: 1190px;
+  margin: auto;
+  padding: 7px;
+}
+
+.footer-content li {
+  display: inline-block;
+  text-align: center;
+  padding: 5px;
+}
+
+.footer-content i {
+  font-size: 25px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.button-bar {
+  background-color: #f18930;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 50px;
+}

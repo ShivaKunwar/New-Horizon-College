@@ -1,0 +1,511 @@
+*{
+    margin:0;
+    padding:0;
+  
+
+}
+
+.main img{
+    width:100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url(6.jpg);
+ background-position:top;
+ background-size: cover;
+ height: 109vh;
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin:auto;
+    font-size: 14px;
+}
+
+.icon{
+    width: 200px;
+float:left;
+height:70px;
+}
+
+.logo{
+    color:gold;
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 20px;
+    float:left;
+    padding-top: 20px;;
+}
+
+.menu{
+    width:400px;
+    float:left;
+    height:70px;
+}
+ul{
+    float:left;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+ul li{
+    list-style: none;
+    margin-left:62px;
+    margin-top:27px;
+    font-size:14px;
+}
+ul li a{
+    text-decoration: none;
+    color:orange;
+    font-family:arial;
+    font-weight:bold;
+    transition:0.4s ease-in-out;
+}
+ ul a::after{
+    background: red;
+    content:'';
+    margin:auto;
+    width:0%;
+    height:2px;
+    transition: 0.2s;
+    display:block;
+}
+ul a:hover::after{
+  width:100%;
+   
+}
+.search{
+    width:330px;
+    float:left;
+    margin-left: 270px;
+}
+.srch{
+    font-family:'Times New Roman';
+    width:200px;
+    height:40px;
+    background: transparent;
+    border:1px solid orange;
+    margin-top:13px;
+    color:white;
+    border-right:none;
+    font-size:16px;
+    float:left;
+    padding:10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+.btn{
+    width:100px;
+    height:40px;
+    background:orange;
+    border:2px solid orange;
+    margin-top: 13px;
+    color:white;
+    font-size:15px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    cursor:pointer;
+}
+.btn:focus{
+    outline: none;
+}
+.srch:focus{
+    outline: none;
+}
+.content{
+    width:1200px;
+    height:auto;
+    margin:auto;
+    color:white;
+    position:relative;
+}
+.content.par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+}
+.content h1{
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+.content .cn{
+background: orange;
+width:160px;
+height:40px;
+border:none;
+margin-bottom: 10px;
+margin-left: 20px;
+font-size: 18px;
+border-radius: 10px;
+cursor: pointer;
+
+}
+.content .cn a{
+    text-decoration: none;
+    color:black;
+    transition: .3s ease;
+}
+
+.cn:hover{
+    background-color: orange;
+}
+.content span{
+    color:orange;
+    font-size: 65px;
+}
+.form{
+    width:250px;
+    height:380px;
+    background: linear-gradient(to top,rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    position:absolute;
+    top:-20px;
+    left:870px;
+    border-radius:10x;
+    padding:25px;
+}
+.form h2{
+    width:220px;
+    font-family: sans-serif;
+    text-align: center;
+    color:orange;
+    font-size: 22px;
+    background-color: white;
+    border-radius:10px;
+    margin:2px;
+    padding:8px;
+}
+.form input{
+    width:240px;
+    height:35px;
+    background: transparent;
+    border-bottom: 1px solid orange;
+    border-top: none;
+    border-right:none ;
+    border-left: none;
+    color:white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+    .form input:focus{
+        outline: none;
+       
+    }
+    ::placeholder{
+        color:white;
+        font-family:Arial;
+    }
+    .btnn{
+       width: 240px;
+      height:40px;
+        background: orange;
+        border: none;
+        margin-top: 30px;
+     
+        border-radius: 10px;
+        cursor:pointer;
+    
+    }
+.dran img{
+    width:30px;
+    height:30px;
+    cursor:pointer;
+    
+}
+
+.sign{
+
+width:80px;
+height:30px;
+border-radius: 10px;
+ background-color:orange;
+  cursor: pointer;
+  padding:2px 8px;
+  color:black;
+  margin-top: 3%;
+ 
+}
+
+
+
+
+
+/* feature start*/
+
+.features
+{
+    background-color:chocolate;
+}
+
+.fear{
+    text-align: center;
+    margin-top:3%;
+    font-size: 35px;
+    margin-bottom: 5%;
+    
+}
+
+p{
+    text-align: center;
+    font-size:25px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2%;
+}
+.col{
+    flex-basis:32% ;
+    text-align: center;
+    margin:3%;
+    background: orange;
+    padding:3%;
+    border-radius:10px;
+
+    
+}
+.col:hover{
+    
+    background-color:rgb(5, 195, 205) ;
+    color:white;
+    box-shadow: 10px 10px  gray;
+    cursor: pointer;
+    transform: scale(1.1);
+ 
+        
+    
+
+}
+
+
+
+
+
+.class {
+    background-color:white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.query {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.query h2 {
+    font-size: 40px;
+    color:black;
+    margin-bottom: 10px;
+}
+
+.query hr {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.query summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #4a4a4a;
+    padding: 10px 0;
+    transition: background-color 0.3s;
+}
+
+.query summary:hover {
+    background-color: #f0f0f0;
+}
+
+.query p {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+.branch{
+    width:80%;
+    margin: auto;
+    background-color: chocolate;
+}
+.branch-col{
+    text-align: center;
+margin-bottom: 10%;
+   margin-top: auto;
+ position: relative;
+ overflow: hidden;
+}
+.branch-col img{
+    height:500px;
+    width:400px;
+    border-radius: 10px;
+    
+}
+.cityname{
+
+position: absolute;
+top:0;
+left:0;
+height:500px;
+width:400px;
+color:white;
+font-size: 30px;
+}
+.cityname:hover h3{
+    background-color:red;
+    position: absolute;
+top:0;
+left:0;
+height:500px;
+width:400px;
+color:white;
+font-size: 35px;
+
+transform: translateY(90%);
+transition: 0.5s;
+}
+.feedback{
+    width:80%
+}
+
+/* feedback section*/
+
+
+
+.feedbac {
+    width: 80%;
+    margin: 20px auto;
+    background-color:chocolate;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+.comment {
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.comment textarea {
+    width: calc(100% - 40px);
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    resize: none;
+    font-size: 16px;
+}
+.comment button {
+    padding: 15px 30px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+}
+.comment button:hover {
+    background-color: #0056b3;
+}
+.comment p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 16px;
+}
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+.comment-author {
+    color: #888;
+    font-size: 14px;
+}
+
+.add img{
+    height:50px;
+    width:50px;
+    border-radius: 50%;
+    padding:10px;
+
+}
+
+
+/*feedback section close*/
+
+/*aboutus start*/
+
+
+
+.aboutus{
+    background-image: url(jg.jpg);
+    min-height: 30vh;
+    width:90%;
+    margin: auto;
+    margin-bottom: 10%;
+    background-position: center;
+  background-size: cover;
+    border-radius: 10px;
+
+
+color:white;
+    align-items: center;
+    justify-content:center ;
+    flex-direction: column;
+
+ 
+}
+.aboutus h1{
+    font-size: 35px;
+}
+.social-icons img {
+    width: 40px; 
+    height: 40px;
+}
+.footer{
+    text-align: center;
+    word-spacing: 10%;
+    padding-top: 7px;
+ 
+/* From https://css.glass */
+background: rgba(36, 193, 198, 0.24);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(0.4px);
+-webkit-backdrop-filter: blur(0.4px);
+border: 1px solid rgba(36, 193, 198, 0.34);
+}
+.lastline img{
+    width:20px;
+    height:10px;
+   cursor: pointer;
+    
+}
+.lastline{
+    display: flex;
+    width:90%;
+    margin: auto;
+    padding-bottom: 7px;
+}
+.privacy{
+    flex:1;
+    display:inline-block;
+    text-align: right;
+    cursor:pointer;
+
+}
+

@@ -1,0 +1,51 @@
+*{
+    padding:0;
+    margin:0;
+
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.class {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.query {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.query h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.query hr {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.query summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #4a4a4a;
+    padding: 10px 0;
+    transition: background-color 0.3s;
+}
+
+.query summary:hover {
+    background-color: #f0f0f0;
+}
+
+.query p {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+}

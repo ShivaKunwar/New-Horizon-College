@@ -1,0 +1,235 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: grey;
+}
+
+header {
+  background-color:white;
+  padding: 20px;
+  text-align: center;
+}
+
+header img {
+  width: 100%;
+min-height: 1; /* Adjust height as needed */
+  object-fit: contain;
+}
+
+
+.cut
+{
+background-color:black;
+height:20vh;
+border-radius: 10px;
+background-image: url("p2.jpg");
+background-position: center;
+position:relative;
+background-size: cover;
+}
+
+.wrapper
+{
+  box-sizing: content-box;
+ 
+  height: 70px;
+  padding: 50px 30px;
+  display: flex;
+  box-shadow: (0 20px 25px rgbao,o,o,2);
+ 
+}
+.words{
+  overflow: hidden;
+  margin-left: 35%;
+  font-size: 50px;
+  font-weight: 600;
+  color: white;
+}
+span{
+  display:block;
+  height:100%;
+  padding-left: 10px;
+  animation: spin_words 6s infinite;
+
+ 
+}
+@keyframes spin_words{
+  10%{
+      transform: translateY(-112%);
+
+  }
+  25%{
+      transform: translateY(-100%);
+  }
+  35%{
+      transform: translateY(-212%);
+  }
+  50%{
+      transform: translateY(-200%);
+  }
+  60%{
+      transform: translateY(-312%);
+  }
+  75%
+  {
+      transform: translateY(-300%);
+  }
+  85%
+  {
+      transform: translateY(-412%);
+  }
+  100%{
+      transform: translateY(-400%);
+  }
+}
+form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type="submit"] {
+  background-color: #4caf50;
+  color: #fff;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+
+
+ 
+  main {
+    padding: 20px;
+  }
+ 
+  .payment-section {
+    background-color:white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    max-width: 400px; /* Adjust maximum width as needed */
+    margin: 0 auto; /* Center the form horizontally */
+  }
+ 
+  .payment-section h2 {
+    color: #333;
+  }
+ 
+  .form-group {
+    margin-bottom: 15px;
+  }
+ 
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+ 
+  input[type="text"] {
+    width: calc(100% - 20px); /* Adjust width as needed */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+ 
+  button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+ 
+  button:hover {
+    background-color: #0056b3;
+  }
+ 
+  .social-icons img {
+    width: 40px;
+    height: 40px;
+}
+.aboutus h1{
+  font-size: 35px;
+}
+.social-icons img {
+  width: 40px; 
+  height: 40px;
+}
+.footer{
+  text-align: center;
+  word-spacing: 10%;
+  padding-top: 7px;
+
+/* From https://css.glass */
+background:chocolate;
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(0.4px);
+-webkit-backdrop-filter: blur(0.4px);
+border: 1px solid rgba(36, 193, 198, 0.34);
+}
+.lastline img{
+  width:20px;
+  height:10px;
+ cursor: pointer;
+  
+}
+.lastline{
+  display: flex;
+  width:90%;
+  margin: auto;
+  padding-bottom: 7px;
+}
+.privacy{
+  flex:1;
+  display:inline-block;
+  text-align: right;
+  cursor:pointer;
+
+}
+
+ 
+  /* Payment method logos styles */
+  .payment-methods {
+    text-align: center;
+    margin-top: 20px;
+  }
+ 
+  .payment-methods p {
+    margin-bottom: 10px;
+  }
+ 
+  .payment-logos {
+    display: flex;
+    justify-content: center;
+  }
+ 
+  .payment-logos img {
+    width: 80px;
+    margin: 0 5px; 
+  
+  }
